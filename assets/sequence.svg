@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-label="Sequence — Windows Music Workbench">
+<title>Sequence · Music Workbench</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25">
+    <stop stop-color="#0d0e12"/><stop offset=".43" stop-color="#171722"/><stop offset=".76" stop-color="#623c46"/><stop offset="1" stop-color="#f98353"/>
+  </linearGradient>
+  <linearGradient id="dark"><stop stop-color="#0c0d12"/><stop offset=".25" stop-color="#1b1c25"/><stop offset=".62" stop-color="#111016"/><stop offset=".95" stop-color="#282637"/><stop offset="1" stop-color="#0e0e12"/></linearGradient>
+  <linearGradient id="wax" gradientTransform="rotate(32 .5 .5)"><stop stop-color="#252838"/><stop offset=".32" stop-color="#0c0d11"/><stop offset=".47" stop-color="#383344"/><stop offset=".51" stop-color="#24202c"/><stop offset=".65" stop-color="#0b0c11"/><stop offset=".85" stop-color="#29232d"/><stop offset="1" stop-color="#100e15"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ffe89d"/><stop offset=".43" stop-color="#ff9458"/><stop offset="1" stop-color="#e94535"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#fa7d56" stop-opacity="0"/><stop offset=".28" stop-color="#ff8263"/><stop offset=".85" stop-color="#ffe4ad"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#171722" stop-opacity="0"/><stop offset="1" stop-color="#171722"/></linearGradient>
+</defs>
+<rect width="1440" height="380" rx="23" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.3" opacity=".7"><path d="M560 280 C730 300 798 56 939 210 S1160 282 1420 -64"/>
+<path d="M560 281.6666666666667 C730 303.3333333333333 798 58.333333333333336 939 206.66666666666666 S1160 280.6 1420 -58.333333333333336"/>
+<path d="M560 283.3333333333333 C730 306.6666666666667 798 60.666666666666664 939 203.33333333333334 S1160 279.2 1420 -52.666666666666664"/>
+<path d="M560 285 C730 310 798 63 939 200 S1160 277.8 1420 -47"/>
+<path d="M560 286.6666666666667 C730 313.3333333333333 798 65.33333333333333 939 196.66666666666666 S1160 276.4 1420 -41.33333333333333"/>
+<path d="M560 288.3333333333333 C730 316.6666666666667 798 67.66666666666667 939 193.33333333333334 S1160 275 1420 -35.66666666666667"/>
+<path d="M560 290 C730 320 798 70 939 190 S1160 273.6 1420 -30"/>
+<path d="M560 291.6666666666667 C730 323.3333333333333 798 72.33333333333333 939 186.66666666666666 S1160 272.2 1420 -24.333333333333336"/>
+<path d="M560 293.3333333333333 C730 326.6666666666667 798 74.66666666666667 939 183.33333333333334 S1160 270.8 1420 -18.666666666666664"/>
+<path d="M560 295 C730 330 798 77 939 180 S1160 269.4 1420 -13"/>
+<path d="M560 296.6666666666667 C730 333.3333333333333 798 79.33333333333333 939 176.66666666666669 S1160 268 1420 -7.333333333333336"/>
+<path d="M560 298.3333333333333 C730 336.6666666666667 798 81.66666666666666 939 173.33333333333334 S1160 266.6 1420 -1.6666666666666714"/>
+<path d="M560 300 C730 340 798 84 939 170 S1160 265.2 1420 4"/>
+<path d="M560 301.6666666666667 C730 343.3333333333333 798 86.33333333333334 939 166.66666666666666 S1160 263.8 1420 9.666666666666671"/>
+<path d="M560 303.3333333333333 C730 346.6666666666667 798 88.66666666666666 939 163.33333333333334 S1160 262.4 1420 15.333333333333329"/>
+<path d="M560 305 C730 350 798 91 939 160 S1160 261 1420 21"/>
+<path d="M560 306.6666666666667 C730 353.3333333333333 798 93.33333333333334 939 156.66666666666666 S1160 259.6 1420 26.66666666666667"/>
+<path d="M560 308.3333333333333 C730 356.6666666666667 798 95.66666666666666 939 153.33333333333334 S1160 258.2 1420 32.33333333333333"/>
+<path d="M560 310 C730 360 798 98 939 150 S1160 256.8 1420 38"/>
+<path d="M560 311.6666666666667 C730 363.3333333333333 798 100.33333333333333 939 146.66666666666669 S1160 255.4 1420 43.66666666666666"/>
+<path d="M560 313.3333333333333 C730 366.66666666666663 798 102.66666666666666 939 143.33333333333334 S1160 254 1420 49.33333333333333"/>
+<path d="M560 315 C730 370 798 105 939 140 S1160 252.6 1420 54.999999999999986"/>
+<path d="M560 316.6666666666667 C730 373.3333333333333 798 107.33333333333333 939 136.66666666666669 S1160 251.2 1420 60.66666666666666"/>
+<path d="M560 318.3333333333333 C730 376.6666666666667 798 109.66666666666667 939 133.33333333333331 S1160 249.8 1420 66.33333333333334"/>
+<path d="M560 320 C730 380 798 112 939 130 S1160 248.4 1420 72"/>
+<path d="M560 321.6666666666667 C730 383.33333333333337 798 114.33333333333334 939 126.66666666666666 S1160 247 1420 77.66666666666669"/>
+<path d="M560 323.3333333333333 C730 386.6666666666667 798 116.66666666666667 939 123.33333333333333 S1160 245.6 1420 83.33333333333334"/>
+<path d="M560 325 C730 390 798 119 939 120 S1160 244.2 1420 89"/>
+<path d="M560 326.6666666666667 C730 393.3333333333333 798 121.33333333333333 939 116.66666666666667 S1160 242.8 1420 94.66666666666666"/>
+<path d="M560 328.3333333333333 C730 396.6666666666667 798 123.66666666666667 939 113.33333333333333 S1160 241.4 1420 100.33333333333334"/>
+<path d="M560 330 C730 400 798 126 939 110 S1160 240 1420 106"/></g>
+<g transform="translate(1126 201)">
+<circle r="351" fill="url(#dark)" stroke="#efa392" stroke-width="1.6"/>
+<circle r="345" fill="url(#wax)" stroke="#08090e" stroke-width="5"/>
+<g fill="none" stroke="#dfb6bd" stroke-width=".8"><circle r="125" opacity="0.70"/><circle r="128.25" opacity="0.20"/><circle r="131.5" opacity="0.20"/><circle r="134.75" opacity="0.20"/><circle r="138" opacity="0.20"/><circle r="141.25" opacity="0.33"/><circle r="144.5" opacity="0.20"/><circle r="147.75" opacity="0.20"/><circle r="151" opacity="0.20"/><circle r="154.25" opacity="0.20"/><circle r="157.5" opacity="0.33"/><circle r="160.75" opacity="0.20"/><circle r="164" opacity="0.20"/><circle r="167.25" opacity="0.70"/><circle r="170.5" opacity="0.20"/><circle r="173.75" opacity="0.33"/><circle r="177" opacity="0.20"/><circle r="180.25" opacity="0.20"/><circle r="183.5" opacity="0.20"/><circle r="186.75" opacity="0.20"/><circle r="190" opacity="0.33"/><circle r="193.25" opacity="0.20"/><circle r="196.5" opacity="0.20"/><circle r="199.75" opacity="0.20"/><circle r="203" opacity="0.20"/><circle r="206.25" opacity="0.33"/><circle r="209.5" opacity="0.70"/><circle r="212.75" opacity="0.20"/><circle r="216" opacity="0.20"/><circle r="219.25" opacity="0.20"/><circle r="222.5" opacity="0.33"/><circle r="225.75" opacity="0.20"/><circle r="229" opacity="0.20"/><circle r="232.25" opacity="0.20"/><circle r="235.5" opacity="0.20"/><circle r="238.75" opacity="0.33"/><circle r="242" opacity="0.20"/><circle r="245.25" opacity="0.20"/><circle r="248.5" opacity="0.20"/><circle r="251.75" opacity="0.70"/><circle r="255" opacity="0.33"/><circle r="258.25" opacity="0.20"/><circle r="261.5" opacity="0.20"/><circle r="264.75" opacity="0.20"/><circle r="268" opacity="0.20"/><circle r="271.25" opacity="0.33"/><circle r="274.5" opacity="0.20"/><circle r="277.75" opacity="0.20"/><circle r="281" opacity="0.20"/><circle r="284.25" opacity="0.20"/><circle r="287.5" opacity="0.33"/><circle r="290.75" opacity="0.20"/><circle r="294" opacity="0.70"/><circle r="297.25" opacity="0.20"/><circle r="300.5" opacity="0.20"/><circle r="303.75" opacity="0.33"/><circle r="307" opacity="0.20"/><circle r="310.25" opacity="0.20"/><circle r="313.5" opacity="0.20"/><circle r="316.75" opacity="0.20"/><circle r="320" opacity="0.33"/><circle r="323.25" opacity="0.20"/><circle r="326.5" opacity="0.20"/><circle r="329.75" opacity="0.20"/></g>
+<circle r="116" stroke="#968591" stroke-width="1" fill="#121116"/>
+<circle r="106" fill="url(#paper)"/>
+<circle r="96" fill="none" stroke="#68152a" stroke-opacity=".48"/>
+<circle r="15" fill="none" stroke="#9e472f"/>
+<circle r="8" fill="#181422"/>
+<g transform="translate(-18 -52) scale(.65) skewX(-11)" stroke-linecap="round" stroke="#2a1920" fill="none" stroke-width="8"><path d="M0 -7v14"/><path d="M14 -16v32"/><path d="M28 -24v48"/><path d="M42 -16v32"/><path d="M56 -7v14"/></g>
+<text x="0" y="59" font-size="13" fill="#3c1920" font-family="Arial,sans-serif" text-anchor="middle" font-weight="700" letter-spacing="2">SIDE A</text>
+</g>
+<g transform="translate(100 165) scale(1.55) skewX(-11)" fill="none" stroke-width="8" stroke-linecap="round" stroke="#ff704a"><path d="M0 -7v14"/><path d="M14 -16v32"/><path d="M28 -24v48"/><path d="M42 -16v32"/><path d="M56 -7v14"/></g>
+<text x="226" y="201" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-5" font-size="111" fill="#fffaf6">Sequence</text>
+<text x="102" y="273" font-family="Arial, sans-serif" font-weight="600" font-size="20" letter-spacing="5.8" fill="#dfd5d5">MUSIC WORKBENCH <tspan fill="#ff8356">/</tspan> WINDOWS</text>
+</svg>
